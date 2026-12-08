@@ -101,9 +101,8 @@ export default function App() {
           <h1 className="brand rise rise-delay-1">{SERIES_TITLE}</h1>
           <span className="brand-rule" aria-hidden />
           <h2 className="hero-company rise rise-delay-2">
-            {entry.company}
-            <br />
-            {entry.systemName}
+            <span className="hero-company-name">{entry.company}</span>
+            <span className="hero-company-system">{entry.systemName}</span>
           </h2>
           <p className="hero-tagline rise rise-delay-3">{entry.tagline}</p>
           <div className="hero-actions rise rise-delay-3">

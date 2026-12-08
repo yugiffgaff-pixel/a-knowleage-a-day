@@ -223,10 +223,23 @@ p {
 
 .hero-company {
   font-family: var(--font-display);
-  font-size: clamp(2rem, 5vw, 3.4rem);
+  font-size: clamp(1.85rem, 4.6vw, 3.1rem);
   font-weight: 600;
-  line-height: 1.15;
-  max-width: 14ch;
+  line-height: 1.25;
+  max-width: min(22rem, 92vw);
+  text-wrap: balance;
+}
+
+.hero-company-name {
+  display: block;
+}
+
+.hero-company-system {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.78em;
+  font-weight: 600;
+  opacity: 0.92;
 }
 
 .hero-tagline {
